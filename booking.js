@@ -1,4 +1,4 @@
-{const API='',MAIL='navarrojulianne05@gmail.com',$=i=>document.getElementById(i),H=36e5;
+{const API='https://script.google.com/macros/s/AKfycbwT8AtWovuj5XOo4lNTfXjfvcjTSTEAr-HDdl-gSD_n81b5RxgVfNEwMmIEdT9f8vOwrA/exec',MAIL='navarrojulianne05@gmail.com',$=i=>document.getElementById(i),H=36e5;
 let all=[],byDay={},view,picked;
 const key=d=>d.getFullYear()+'-'+d.getMonth()+'-'+d.getDate(),time=d=>d.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'}),full=d=>d.toLocaleDateString([],{weekday:'long',month:'long',day:'numeric'})+' at '+time(d);
 try{$('tz').textContent=Intl.DateTimeFormat().resolvedOptions().timeZone.replace(/_/g,' ')}catch(e){}
